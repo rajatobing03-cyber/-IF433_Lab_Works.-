@@ -9,4 +9,11 @@ fun main() {
         age = 25
     }
     print(user)
+
+    println("\n=== TEST ALSO ===")
+    val numbers = mutableListOf(1,2,3)
+    numbers.also {
+        println("Log Sebelum Di Tambah: $it")
+    }.add(4)
+    println("Setelah ditambah: $numbers")
 }
