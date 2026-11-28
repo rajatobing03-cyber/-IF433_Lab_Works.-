@@ -67,4 +67,8 @@ fun main() {
     println("Total daya: $totalPower Watt")
     println("Smart Home Dashboard")
     println("Jumlah perangkat: ${homeDevices.size}")
+
+    homeDevices.forEach {
+        println(it.diagnose())
+    }
 }
