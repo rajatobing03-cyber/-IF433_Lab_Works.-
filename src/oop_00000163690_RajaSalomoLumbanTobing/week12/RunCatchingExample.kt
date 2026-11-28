@@ -11,4 +11,12 @@ fun main() {
 
     val recoverd = result.recover { 0 }.getOrNull()
     println("recoverd Value: $recoverd")
+
+    runCatching {
+        "100".toInt()
+    }.onSuccess { v ->
+        println("Berhasil dikonversi: $v")
+    }.onFailure { e ->
+        println("Gagal konversi: ${e.message}")
+    }
 }
