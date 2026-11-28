@@ -10,16 +10,13 @@ fun dispenseKibble(
         "Porsi kibble harus lebih dari 0 gr"
     }
 
+    // Langkah 4
     if (isJammed) {
         throw DispenserJamException()
     }
 
-    if (requestedGram > availableGram) {
-        throw FoodEmptyException(
-            requestedGram,
-            availableGram
-        )
-    }
+
+    println("Kibble berhasil dikeluarkan!")
 
     return availableGram - requestedGram
 }
