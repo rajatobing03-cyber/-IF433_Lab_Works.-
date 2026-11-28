@@ -59,6 +59,12 @@ fun main() {
         println("=== Ringkasan Perangkat ===")
         println("Jumlah perangkat: ${this.size}")
     }
+
+    val totalPower = homeDevices.run {
+        sumOf { it.powerLoad }
+    }
+
+    println("Total daya: $totalPower Watt")
     println("Smart Home Dashboard")
     println("Jumlah perangkat: ${homeDevices.size}")
 }
