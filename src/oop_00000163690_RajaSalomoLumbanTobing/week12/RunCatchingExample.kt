@@ -5,4 +5,10 @@ fun main() {
     val result: Result<Int> = runCatching{
         "42X".toInt()
     }
+
+    val safeValue = result.getOrElse { -1 }
+    println("safe Value (getOrElse $safeValue): $safeValue)")
+
+    val recoverd = result.recover { 0 }.getOrNull()
+    println("recoverd Value: $recoverd")
 }
