@@ -55,7 +55,10 @@ fun main() {
     searchResult?.let {
         println(it.diagnose())
     }
-
+    with(homeDevices) {
+        println("=== Ringkasan Perangkat ===")
+        println("Jumlah perangkat: ${this.size}")
+    }
     println("Smart Home Dashboard")
     println("Jumlah perangkat: ${homeDevices.size}")
 }
