@@ -10,3 +10,14 @@ fun divide(a: Int, b: Int): Int {
         print("Division attempt finished")
     }
 }
+fun main() {
+    println("=== TEST TRY EXPRESSION ===")
+    val inputString = "123A"
+
+    val result: Int = try {
+        Integer.parseInt(inputString)
+    } catch (e: ArithmeticException) {
+        -1
+    }
+    println("Hasil Parsing: $result")
+}
