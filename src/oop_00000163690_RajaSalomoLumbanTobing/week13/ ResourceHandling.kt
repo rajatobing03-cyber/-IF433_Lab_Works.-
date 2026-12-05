@@ -1,5 +1,4 @@
 package oop_00000163690_RajaSalomoLumbanTobing.week13
-
 import java.io.File
 
 fun main() {
