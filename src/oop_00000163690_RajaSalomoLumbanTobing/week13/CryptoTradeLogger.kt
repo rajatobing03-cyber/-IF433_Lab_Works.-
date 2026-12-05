@@ -1,5 +1,7 @@
 package oop_00000163690_RajaSalomoLumbanTobing.week13
+
 import java.io.File
+import java.io.FileNotFoundException
 
 data class TradeRecord(
     val id: Int,
@@ -36,6 +38,7 @@ fun saveTrades(trades: List<TradeRecord>, path: String) {
         }
     }
 }
+
 fun loadTrades(path: String): List<TradeRecord> {
     return try {
         File(path)
@@ -46,6 +49,7 @@ fun loadTrades(path: String): List<TradeRecord> {
         emptyList()
     }
 }
+
 fun main() {
 
     val trades = listOf(
@@ -63,9 +67,10 @@ fun main() {
 
     val totalPnl = loadedData.sumOf { it.pnl }
 
-    val totalPnl = loadedData.sumOf { it.pnl }
-
     println("=== VALID TRADE DATA ===")
     loadedData.forEach {
         println(it)
     }
+
+    println("==== TOTAL PnL BERSIH: $totalPnl ====")
+}
