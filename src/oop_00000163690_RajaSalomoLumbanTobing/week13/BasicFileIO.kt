@@ -6,4 +6,8 @@ fun main() {
     val file = File("notes.txt")
     file.writeText("Line 1: Inisialisasi sistem.\n ")
     println("file berhasil di buat dan tulis")
+
+    file.appendText("line 2 : Menabahkan konfigurasi baru.\n")
+    println("Teks berhasil di-append.")
 }
+
