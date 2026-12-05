@@ -23,3 +23,15 @@ fun loadStudents(path: String): List<Student> {
         emptyList()
     }
 }
+
+fun main() {
+    val student = listOf(
+        Student("Alice", age = 20, gpa = 3.8),
+        Student("Bob", age = 22, gpa = 3.5),
+    )
+    saveStudents(student, path = "students.csv")
+
+    val loaded = loadStudents(path = "students.csv")
+    println("=== LOADED STUDENT DATA ===")
+    loaded.forEach { println(it) }
+}
